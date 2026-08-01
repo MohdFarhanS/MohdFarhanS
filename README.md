@@ -100,7 +100,7 @@ Available for full-time positions and freelance projects.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MohdFarhanS&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MohdFarhanS&show_icons=true&theme=tokyonight&hide_border=true)
 &nbsp;
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MohdFarhanS&layout=compact&theme=tokyonight&hide_border=true)
 
